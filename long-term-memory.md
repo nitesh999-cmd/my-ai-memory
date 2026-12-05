@@ -64,3 +64,13 @@ However, I can suggest ways you could find new AI tools:
 
 1. **Visit Reddit directly**: Check subreddits like r/AI, r/MachineLearning, or r/ChatGPT
 2. **AI tool aggregators**: Sites like Product Hunt, Futurepedia, or There's
+
+- I appreciate you asking, but I should clarify that I can't actually search Reddit or browse the internet in real-time. I don't have access to current web data or the ability to perform live searches.
+
+However, I can suggest some ways you could find new AI tools:
+
+1. **Reddit communities to check:**
+   - r/artificial
+   - r/MachineLearning
+   - r/OpenAI
+   - r/ChatGPT
