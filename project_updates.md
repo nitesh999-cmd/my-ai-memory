@@ -763,3 +763,24 @@ The sole non-redundant takeaway is a **basic list of suggested resources**, incl
 
 ## Recommendation
 These notes should be **discarded or replaced** with actual research content. To gather meaningful AI tool updates, visit the suggested subreddits or aggregator sites directly, as the notes themselves repeatedly advise.
+
+## Weekly Summary (2026-12-06)
+# Summary: This Isn't Research Notes
+
+These notes don't contain any meaningful research updates to summarize. The content is simply **repeated AI chatbot responses** (appearing to be from Claude or a similar LLM) all saying the same thing:
+
+1. **The AI cannot browse the internet or Reddit in real-time**
+2. **Knowledge is limited to April 2024**
+3. **Users are redirected to subreddits like r/artificial, r/MachineLearning, and r/ChatGPT**
+
+---
+
+## What You May Actually Need
+
+If you're looking for a summary of **real AI research updates**, I'd recommend:
+
+- Sharing actual research papers, articles, or notes
+- Pasting content from sources like **arXiv, MIT Tech Review, or AI blogs**
+- Describing the topic area you want me to focus on
+
+Would you like help finding or organizing legitimate AI research content instead?
