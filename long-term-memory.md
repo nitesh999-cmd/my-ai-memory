@@ -85,3 +85,10 @@ However, I can suggest a few ways you could find new AI tools discussed on Reddi
    - r/OpenAI
    - r/aitools
    - r/ChatGP
+
+- I don't have the ability to search the internet or access Reddit in real-time. I can't browse websites or check what's currently trending today.
+
+However, I can suggest a few ways you could find new AI tools:
+
+1. **Visit Reddit directly**: Check subreddits like r/AI, r/MachineLearning, or r/ChatGPT
+2. **AI tool aggregators**: Sites like Product Hunt, Hugging Face, or
