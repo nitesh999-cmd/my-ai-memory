@@ -10,3 +10,11 @@ However, I can suggest some ways you could find new AI tools discussed on Reddit
    - r/OpenAI
    - r/ChatGPT
    - r/AITools
+
+- I don't have the ability to search the internet or access Reddit in real-time. I can't browse websites or retrieve current information from today.
+
+However, I can help you in other ways:
+
+1. **Search yourself**: Visit Reddit.com and search r/artificial or r/aitools
+2. **I can discuss AI tools**: If you find a tool and want to know about it, describe it and I'll help explain how it works
+3. **I can
