@@ -56,3 +56,10 @@ However, I can suggest a few ways you could find new AI tools on Reddit:
    - r/OpenAI
    - r/LocalLLM
    - r/tool
+
+- I don't have the ability to search the internet or access Reddit in real-time. I can't browse websites or retrieve current information from today.
+
+However, I can help you in other ways:
+
+1. **Search yourself**: Visit reddit.com and try subreddits like r/artificial, r/MachineLearning, or r/aitools
+2. **Tell me what you find**: Share a tool you discover, and I can help explain it or discuss
