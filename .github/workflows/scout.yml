@@ -2,7 +2,12 @@ name: Nightly Scout
 on:
   schedule:
     - cron: '0 0,4,8 * * *' 
-  workflow_dispatch: 
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Test only: no paid call, nothing saved'
+        type: boolean
+        default: true
 jobs:
   run-scout:
     runs-on: ubuntu-latest
@@ -23,7 +28,7 @@ jobs:
         run: pip install anthropic
 
       - name: Run Scout Script
-        run: python research_scout.py
+        run: python research_scout.py ${{ inputs.dry_run && '--dry-run' || '' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
@@ -31,6 +36,7 @@ jobs:
         run: |
           git config user.name "ScoutBot"
           git config user.email "bot@github.com"
-          git add .
+          git add long-term-memory.md
+          [ -f scout-seen.txt ] && git add scout-seen.txt
           git commit -m "Scout updated memory" || echo "No changes to commit"
           git push
