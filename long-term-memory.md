@@ -24,3 +24,5 @@ However, I can suggest ways you could find new AI tools:
 **What I can help with instead:**
 
 - If you share a Reddit
+
+- 2026-12-17: **Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server**. LocalGPT is a ChatGPT-style iOS/Android app for running your own LLM server. Source: Hacker News, https://github.com/yazinsai/localgpt
