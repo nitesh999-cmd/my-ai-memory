@@ -28,3 +28,5 @@ However, I can suggest ways you could find new AI tools:
 - 2026-12-17: **Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server**. LocalGPT is a ChatGPT-style iOS/Android app for running your own LLM server. Source: Hacker News, https://github.com/yazinsai/localgpt
 
 - 2026-12-18: **Show HN: Takt – Run more coding agents without slowing down your computer**. Takt is a tool to run multiple coding agents without degrading computer performance. Source: Hacker News, https://takt.now/
+
+- 2026-12-19: **Show HN: Cuddle-1 – A full-duplex speech model with memory encoded in audio**. Cuddle-1 is a full-duplex speech model with memory encoded in audio that someone could use. Source: Hacker News, https://taicu.org/cuddle
