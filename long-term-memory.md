@@ -30,3 +30,5 @@ However, I can suggest ways you could find new AI tools:
 - 2026-12-18: **Show HN: Takt – Run more coding agents without slowing down your computer**. Takt is a tool to run multiple coding agents without degrading computer performance. Source: Hacker News, https://takt.now/
 
 - 2026-12-19: **Show HN: Cuddle-1 – A full-duplex speech model with memory encoded in audio**. Cuddle-1 is a full-duplex speech model with memory encoded in audio that someone could use. Source: Hacker News, https://taicu.org/cuddle
+
+- 2026-12-20: **Show HN: A live map of what your agents are doing**. A live map visualization tool that displays the activities of agents in real-time. Source: Hacker News, https://github.com/ktataa/patchbay

@@ -16,3 +16,4 @@ https://github.com/Foundry376/Mailspring/blob/master/README.md
 https://github.com/openspans/openspans
 https://valuationvertigo.com
 https://taicu.org/cuddle
+https://github.com/ktataa/patchbay
