@@ -797,3 +797,21 @@ After reviewing the provided notes, **there are no actual research updates to su
 
 **Recommendation:**
 To generate a meaningful summary, you would need to provide notes containing actual research content such as findings, studies, tool descriptions, or sourced information. The current notes do not contain any top updates to highlight.
+
+## Weekly Summary (2026-12-20)
+# Top 3 Most Important Updates
+
+## 1. 🗺️ Live Agent Activity Map (Dec 20)
+A real-time visualization tool for monitoring agent activities as they happen — a potentially critical tool for anyone managing complex multi-agent workflows. As agentic AI systems grow in complexity, observability tools like this become essential infrastructure.
+🔗 https://github.com/ktataa/patchbay
+
+## 2. ⚡ Takt – Multi-Agent Performance Management (Dec 18)
+A tool enabling users to run multiple coding agents simultaneously without degrading system performance. This directly addresses a core bottleneck in agentic AI workflows, where resource contention limits practical scalability.
+🔗 https://takt.now/
+
+## 3. 🎙️ Cuddle-1 – Full-Duplex Speech Model with Audio Memory (Dec 19)
+A novel speech model that encodes memory directly in audio — a technically distinctive approach that could advance conversational AI by enabling more natural, context-aware voice interactions without relying on separate memory systems.
+🔗 https://taicu.org/cuddle
+
+---
+**Note:** LocalGPT (Dec 17) was excluded from the top 3 as self-hosted chat interfaces are a relatively well-established category, while the above updates represent more novel or infrastructurally significant developments.
