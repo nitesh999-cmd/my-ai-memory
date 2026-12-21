@@ -17,3 +17,7 @@ https://github.com/openspans/openspans
 https://valuationvertigo.com
 https://taicu.org/cuddle
 https://github.com/ktataa/patchbay
+https://vespin.dev/
+https://motionscript.dev
+https://narioinc.github.io/sentinel-v2/
+https://github.com/xibe-ai/xibe
