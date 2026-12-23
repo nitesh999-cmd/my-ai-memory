@@ -7,3 +7,5 @@
 - 2026-12-22: **Show HN: I trained a tiny 99 KB model to extract articles from messy HTML**. A trained model that extracts articles from messy HTML. Source: Hacker News, https://webxtract.taekim.dev/
 
 - 2026-12-22: **Show HN: I built an RPG where AI coding agents fight each other over MCP**. Someone built an RPG game where AI coding agents compete against each other using MCP. Source: Hacker News, https://ai-arena.dev
+
+- 2026-12-23: **Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses**. TUI-Test is an end-to-end testing tool for command-line interfaces, text user interfaces, and AI harnesses. Source: Hacker News, https://github.com/microsoft/tui-test

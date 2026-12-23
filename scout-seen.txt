@@ -26,3 +26,6 @@ https://github.com/day50-dev/unrefuse
 https://github.com/NoyceDev/noyce
 https://webxtract.taekim.dev/
 https://ai-arena.dev
+https://tools.imuxuan.com/agent-leak-scan/
+https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99
+https://github.com/microsoft/tui-test
