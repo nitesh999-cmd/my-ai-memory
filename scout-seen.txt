@@ -35,3 +35,5 @@ https://colleo.ideastone.tech/
 https://github.com/Kanai2003/shelp
 https://jayaragul.github.io/THE_VISSION/
 https://www.ampup.ai/blog/claude-code-wrapped
+https://www.adriankrebs.ch/hn-lab-sentiment/
+https://singularityrecord.com

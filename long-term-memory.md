@@ -11,3 +11,5 @@
 - 2026-12-23: **Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses**. TUI-Test is an end-to-end testing tool for command-line interfaces, text user interfaces, and AI harnesses. Source: Hacker News, https://github.com/microsoft/tui-test
 
 - 2026-12-23: **Show HN: Jade – A local-first Markdown workspace for humans and AI agents**. Jade is a local-first Markdown workspace for humans and AI agents. Source: Hacker News, https://github.com/ianchitdas/Jade
+
+- 2026-12-24: **Show HN: Tracking HN sentiment on AI labs and their models**. A tool that tracks sentiment about AI labs and their models on Hacker News. Source: Hacker News, https://www.adriankrebs.ch/hn-lab-sentiment/
