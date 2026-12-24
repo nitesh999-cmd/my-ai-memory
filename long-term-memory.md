@@ -13,3 +13,5 @@
 - 2026-12-23: **Show HN: Jade – A local-first Markdown workspace for humans and AI agents**. Jade is a local-first Markdown workspace for humans and AI agents. Source: Hacker News, https://github.com/ianchitdas/Jade
 
 - 2026-12-24: **Show HN: Tracking HN sentiment on AI labs and their models**. A tool that tracks sentiment about AI labs and their models on Hacker News. Source: Hacker News, https://www.adriankrebs.ch/hn-lab-sentiment/
+
+- 2026-12-24: **Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)**. A tool that enables web-based language models to read and write to your data via a shareable link. Source: Hacker News, https://github.com/thom-heinrich/piratecontextprotocol
