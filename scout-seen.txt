@@ -41,3 +41,4 @@ https://github.com/thom-heinrich/piratecontextprotocol
 https://github.com/anthod0/fast-prompt-guard
 https://megachef.ai
 https://github.com/bcmyguest/oncebitten
+https://github.com/kalaksi/lightkeeper/

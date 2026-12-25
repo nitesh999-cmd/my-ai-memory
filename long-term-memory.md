@@ -17,3 +17,5 @@
 - 2026-12-24: **Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)**. A tool that enables web-based language models to read and write to your data via a shareable link. Source: Hacker News, https://github.com/thom-heinrich/piratecontextprotocol
 
 - 2026-12-25: **Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms**. A prompt injection model written in TypeScript that executes in 0.15ms and is 1.15 MB in size. Source: Hacker News, https://github.com/anthod0/fast-prompt-guard
+
+- 2026-12-25: **Show HN: Lightkeeper – a server monitoring and management tool, with MCP support**. Lightkeeper is a server monitoring and management tool that supports MCP. Source: Hacker News, https://github.com/kalaksi/lightkeeper/
