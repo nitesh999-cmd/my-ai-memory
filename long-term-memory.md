@@ -15,3 +15,5 @@
 - 2026-12-24: **Show HN: Tracking HN sentiment on AI labs and their models**. A tool that tracks sentiment about AI labs and their models on Hacker News. Source: Hacker News, https://www.adriankrebs.ch/hn-lab-sentiment/
 
 - 2026-12-24: **Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)**. A tool that enables web-based language models to read and write to your data via a shareable link. Source: Hacker News, https://github.com/thom-heinrich/piratecontextprotocol
+
+- 2026-12-25: **Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms**. A prompt injection model written in TypeScript that executes in 0.15ms and is 1.15 MB in size. Source: Hacker News, https://github.com/anthod0/fast-prompt-guard

@@ -38,3 +38,6 @@ https://www.ampup.ai/blog/claude-code-wrapped
 https://www.adriankrebs.ch/hn-lab-sentiment/
 https://singularityrecord.com
 https://github.com/thom-heinrich/piratecontextprotocol
+https://github.com/anthod0/fast-prompt-guard
+https://megachef.ai
+https://github.com/bcmyguest/oncebitten
