@@ -19,3 +19,5 @@
 - 2026-12-25: **Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms**. A prompt injection model written in TypeScript that executes in 0.15ms and is 1.15 MB in size. Source: Hacker News, https://github.com/anthod0/fast-prompt-guard
 
 - 2026-12-25: **Show HN: Lightkeeper – a server monitoring and management tool, with MCP support**. Lightkeeper is a server monitoring and management tool that supports MCP. Source: Hacker News, https://github.com/kalaksi/lightkeeper/
+
+- 2026-12-26: **Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP**. Microsprite is a pixel art editor that can export to Godot and Phaser with MCP support. Source: Hacker News, https://microsprite.com/
