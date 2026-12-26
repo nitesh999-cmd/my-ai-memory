@@ -21,3 +21,5 @@
 - 2026-12-25: **Show HN: Lightkeeper – a server monitoring and management tool, with MCP support**. Lightkeeper is a server monitoring and management tool that supports MCP. Source: Hacker News, https://github.com/kalaksi/lightkeeper/
 
 - 2026-12-26: **Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP**. Microsprite is a pixel art editor that can export to Godot and Phaser with MCP support. Source: Hacker News, https://microsprite.com/
+
+- 2026-12-26: **Show HN: Mobaide – Use coding agents on all your computers without SSH**. Mobaide is a coding agents tool that works on computers without needing SSH. Source: Hacker News, https://github.com/syrax90/mobaide
