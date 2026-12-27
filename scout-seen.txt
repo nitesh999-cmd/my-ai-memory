@@ -49,3 +49,6 @@ https://ravens.run/
 https://aprompt.org/
 https://github.com/syrax90/mobaide
 https://swaptryon.com/
+https://github.com/manifatura/manifatura
+https://github.com/addisonhuddy/kite
+https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US

@@ -23,3 +23,5 @@
 - 2026-12-26: **Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP**. Microsprite is a pixel art editor that can export to Godot and Phaser with MCP support. Source: Hacker News, https://microsprite.com/
 
 - 2026-12-26: **Show HN: Mobaide – Use coding agents on all your computers without SSH**. Mobaide is a coding agents tool that works on computers without needing SSH. Source: Hacker News, https://github.com/syrax90/mobaide
+
+- 2026-12-27: **Show HN: Manifatura – A composable Rust library for building agents**. Manifatura is a composable Rust library for building agents. Source: Hacker News, https://github.com/manifatura/manifatura
