@@ -3,3 +3,5 @@
 - 2026-12-28: **Show HN: FitCheck – estimate which local AI models your GPU can run**. FitCheck is a tool to estimate which local AI models your GPU can run. Source: Hacker News, https://redlinecortex.itch.io/fitcheck
 
 - 2026-12-28: **Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing**. Buncha.ai is an AI router built for self-hosted AI with sharing capabilities. Source: Hacker News, https://github.com/boristsr/buncha.ai
+
+- 2026-12-29: **Show HN: Stem Fission, a new music source separation model**. Stem Fission is a new music source separation model that can be used to separate audio into different musical components. Source: Hacker News, https://github.com/facebookresearch/stem-fission

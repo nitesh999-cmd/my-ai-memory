@@ -58,3 +58,5 @@ https://onemilliontoken.com
 https://github.com/boristsr/buncha.ai
 https://github.com/yannabadie/agentrules-mcp-guard
 https://wrapped2026.artfish.ai/
+https://github.com/facebookresearch/stem-fission
+https://omalled.com/projects/apps/uncraq/
