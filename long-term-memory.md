@@ -5,3 +5,5 @@
 - 2026-12-28: **Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing**. Buncha.ai is an AI router built for self-hosted AI with sharing capabilities. Source: Hacker News, https://github.com/boristsr/buncha.ai
 
 - 2026-12-29: **Show HN: Stem Fission, a new music source separation model**. Stem Fission is a new music source separation model that can be used to separate audio into different musical components. Source: Hacker News, https://github.com/facebookresearch/stem-fission
+
+- 2026-12-29: **Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model**. Kanti TTS is an open-source neural text-to-speech model that runs on CPU with a 254KB size. Source: Hacker News, https://kantiai.com/
