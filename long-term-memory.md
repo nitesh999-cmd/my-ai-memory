@@ -7,3 +7,5 @@
 - 2026-12-29: **Show HN: Stem Fission, a new music source separation model**. Stem Fission is a new music source separation model that can be used to separate audio into different musical components. Source: Hacker News, https://github.com/facebookresearch/stem-fission
 
 - 2026-12-29: **Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model**. Kanti TTS is an open-source neural text-to-speech model that runs on CPU with a 254KB size. Source: Hacker News, https://kantiai.com/
+
+- 2026-12-30: **Show HN: Self-hosted archive for all your AI chats, instantly searchable**. A self-hosted archive for storing and searching AI chats. Source: Hacker News, https://github.com/ameesme/fiche
