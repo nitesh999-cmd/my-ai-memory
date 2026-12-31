@@ -9,3 +9,5 @@
 - 2026-12-29: **Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model**. Kanti TTS is an open-source neural text-to-speech model that runs on CPU with a 254KB size. Source: Hacker News, https://kantiai.com/
 
 - 2026-12-30: **Show HN: Self-hosted archive for all your AI chats, instantly searchable**. A self-hosted archive for storing and searching AI chats. Source: Hacker News, https://github.com/ameesme/fiche
+
+- 2026-12-31: **Show HN: I indexed 200k UI components so Claude stops building its own**. An index of 200k UI components that Claude can use instead of building its own. Source: Hacker News, https://github.com/mishafyi/OpenDesign-MCP

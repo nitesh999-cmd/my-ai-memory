@@ -67,3 +67,7 @@ https://www.callgeist.com/
 https://github.com/ameesme/fiche
 https://github.com/anything-that-has-blood/blooddesign
 https://github.com/elearningplugins/briansjobsearch-mcp
+https://news.ycombinator.com/item?id=51121498
+https://github.com/mishafyi/OpenDesign-MCP
+https://news.ycombinator.com/item?id=51123482
+https://chuanqisun.github.io/warp-tts/
