@@ -71,3 +71,7 @@ https://news.ycombinator.com/item?id=51121498
 https://github.com/mishafyi/OpenDesign-MCP
 https://news.ycombinator.com/item?id=51123482
 https://chuanqisun.github.io/warp-tts/
+https://chuanqisun.github.io/warp-stt/
+https://github.com/Ixway-Labs/ixway
+https://askpaulette.com/
+https://app.uxwoz.com/

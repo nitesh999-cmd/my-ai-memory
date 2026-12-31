@@ -11,3 +11,5 @@
 - 2026-12-30: **Show HN: Self-hosted archive for all your AI chats, instantly searchable**. A self-hosted archive for storing and searching AI chats. Source: Hacker News, https://github.com/ameesme/fiche
 
 - 2026-12-31: **Show HN: I indexed 200k UI components so Claude stops building its own**. An index of 200k UI components that Claude can use instead of building its own. Source: Hacker News, https://github.com/mishafyi/OpenDesign-MCP
+
+- 2026-12-31: **Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir**. Ixway is an open source AI gateway for coding agents, apps and teams written in Elixir. Source: Hacker News, https://github.com/Ixway-Labs/ixway
