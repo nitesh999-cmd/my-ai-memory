@@ -75,3 +75,5 @@ https://chuanqisun.github.io/warp-stt/
 https://github.com/Ixway-Labs/ixway
 https://askpaulette.com/
 https://app.uxwoz.com/
+https://sciencesignals.com/
+https://github.com/rubberduckmaths/octonary-cubic
