@@ -79,3 +79,4 @@ https://sciencesignals.com/
 https://github.com/rubberduckmaths/octonary-cubic
 https://github.com/viditvidit/helios-ade
 https://realdetector.ai/agents
+https://cozec.github.io/silentdiff/

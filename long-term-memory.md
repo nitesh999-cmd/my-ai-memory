@@ -17,3 +17,5 @@
 - 2027-01-01: **Show HN: Science Signals – AI finds the 5 most important science papers daily**. An AI tool that finds and identifies the 5 most important science papers each day. Source: Hacker News, https://sciencesignals.com/
 
 - 2027-01-01: **Show HN: Helios ADE, all your coding agents in single chat, across machines**. Helios ADE is a tool that consolidates multiple coding agents into a single chat interface across machines. Source: Hacker News, https://github.com/viditvidit/helios-ade
+
+- 2027-01-02: **Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked**. SilentDiff is an AI tool that audits the changes made by your AI coding agent compared to what you requested. Source: Hacker News, https://cozec.github.io/silentdiff/
